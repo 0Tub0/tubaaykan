@@ -1,4 +1,5 @@
-# tubaaykan
+# 0Tub0
+
 Hi 👋, I'm Tuba Aykan
 
 🎓 Computer Engineering student who enjoys building things that **mean something**  
