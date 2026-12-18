@@ -1,34 +1,28 @@
-# 0Tub0
+# Hi, I'm Tuba 👋
 
-Hi 👋, I'm Tuba Aykan
+**Information Engineering student at TUM Campus Heilbronn** — I build things where code meets art: tools that listen, plan and draw.
 
-🎓 Computer Engineering student who enjoys building things that **mean something**  
-💻 I develop web-based projects focused on real-life problems  
-🎨 I explore art, photography & visual storytelling as creative tools  
-🧠 Curious about human behavior, psychology & technology  
-🌍 Passionate about sustainability, education & cultural exchange  
+## 🚀 Featured projects
 
+| | Project | What it does | Built with |
+|---|---|---|---|
+| 🎨 | [**CYMATICS**](https://github.com/tubaaykan/cymatics) | Audio-to-art studio: turn any song or your own voice into generative artwork | JavaScript · Web Audio · hand-written FFT · Canvas |
+| 🌀 | [**Messy Mind**](https://github.com/tubaaykan/messy-mind) | Voice-first planner: speak in Turkish, English or German, get calendar tasks | JavaScript · Android (Java) · Gemini API · GitHub Actions |
+| 📔 | [**Visual Diary**](https://github.com/tubaaykan/visual-diary) | A diary of daily mood colors, photos and voice notes | Python · Django |
+| 🗓️ | [**Exam Planner**](https://github.com/tubaaykan/Exam_Planner) | Assigns exam proctors across a university hierarchy *(contributor)* | Python · Django |
 
-🌱 **What I’m currently learning**  
-- Backend development with Django  
-- Relational databases (MySQL, PostgreSQL)  
-- Writing cleaner, more scalable code  
-- Using visual thinking to improve user experience  
+## 🛠️ Tools I use
 
-🤝 **Open to collaborations on**  
-- Projects that combine **technology and creativity**  
-- Educational, academic or student-centered platforms  
-- Open-source & experimental ideas  
+`Python` `Django` `JavaScript` `Java` `HTML/CSS` `SQL` `Git` `GitHub Actions`
 
+## 🌱 Currently
 
-🚀 **What I like to build**  
-- Academic & assistant scheduling systems  
-- City guides & travel-oriented web platforms  
-- Mood, habit & productivity tools  
-- Creative web experiments inspired by art & photography  
+- 🎓 First semester of Information Engineering at TUM Heilbronn
+- 📚 Learning backend development with Django and relational databases
+- 🎭 Outside code: dance, yoga, photography and content creation
 
+## 🤝 Open to
 
- 
-- 💼 LinkedIn: https://www.linkedin.com/in/tuba-aykan-tum/  
-- ✉️ Email: tuvbaaykan@gmail.com  
+Working-student roles and projects that combine **technology and creativity**, education, or experimental ideas.
 
+💼 [LinkedIn](https://www.linkedin.com/in/tuba-aykan-tum/) · ✉️ tuvbaaykan@gmail.com
