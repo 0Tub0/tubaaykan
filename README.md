@@ -29,6 +29,6 @@ Hi 👋, I'm Tuba Aykan
 
 
  
-- 💼 LinkedIn: https://www.linkedin.com/in/tuba-aykan-a691a3323/  
+- 💼 LinkedIn: https://www.linkedin.com/in/tuba-aykan-tum/  
 - ✉️ Email: tuvbaaykan@gmail.com  
 
